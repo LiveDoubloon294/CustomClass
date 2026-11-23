@@ -25,6 +25,14 @@ public class BrawlStarsCharacter{
       ammo = 3;
    }
    
+   // simple
+   public BrawlStarsCharacter(
+                              String name,
+                              int level){
+      this.name = name;
+      this.level = level;                             
+   }
+   
    public BrawlStarsCharacter(
                               String name,
                               String skin,
@@ -36,16 +44,16 @@ public class BrawlStarsCharacter{
                               int level,
                               boolean hasHypercharge,
                               int ammo){
-   this.name = name;
-   this.skin = skin;
-   this.rarity = rarity;
-   this.health = health;
-   this.speed = speed;
-   this.isMeta = isMeta;
-   this.brawlerClass = brawlerClass;
-   this.level = level;
-   this.hasHypercharge = hasHypercharge;
-   this.ammo = ammo;
+      this.name = name;
+      this.skin = skin;
+      this.rarity = rarity;
+      this.health = health;
+      this.speed = speed;
+      this.isMeta = isMeta;
+      this.brawlerClass = brawlerClass;
+      this.level = level;
+      this.hasHypercharge = hasHypercharge;
+      this.ammo = ammo;
    }
    
    // methods
