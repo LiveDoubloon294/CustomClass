@@ -62,8 +62,12 @@ public class BrawlStarsCharacter{
       // levels up brawler, increasing health
       level++;
       health += 200;
-      System.out.println("LEVELED UP!\nYour brawler is now level " + level);
+      System.out.println(printLevelUp());
       
+   }
+   
+   public String printLevelUp(){
+      return "LEVELED UP!\nYour brawler is now level " + level;
    }
    
    
