@@ -116,4 +116,13 @@ public class BrawlStarsCharacter{
          System.out.println(name + " is not level 11! You cannot buy a Hypercharge.");
       }
    }
+   
+   // getter
+   public boolean getIsMeta(){
+      return isMeta;
+   }
+   
+   public void setIsMeta(boolean isMeta){
+      this.isMeta = isMeta;
+   }
 }
