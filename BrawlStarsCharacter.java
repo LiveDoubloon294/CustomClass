@@ -122,6 +122,7 @@ public class BrawlStarsCharacter{
       return isMeta;
    }
    
+   // setter
    public void setIsMeta(boolean isMeta){
       this.isMeta = isMeta;
    }
