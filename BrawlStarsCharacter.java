@@ -1,7 +1,6 @@
 public class BrawlStarsCharacter{
    // instance variables
    private String name;
-   private String skin;
    private String rarity;
    private int health;
    private double speed;
@@ -10,11 +9,11 @@ public class BrawlStarsCharacter{
    private int level;
    private boolean hasHypercharge;
    private int ammo;
+   private BrawlStarsSkin skin;
    
    // constructors
    public BrawlStarsCharacter(){
       name = "Shelly";
-      skin = "default";
       rarity = "common";
       health = 7500;
       speed = 1.0;
@@ -23,19 +22,21 @@ public class BrawlStarsCharacter{
       level = 1;
       hasHypercharge = false;
       ammo = 3;
+      skin = new BrawlStarsSkin();
    }
    
    // simple
    public BrawlStarsCharacter(
                               String name,
-                              int level){
+                              int level,
+                              BrawlStarsSkin skin){
       this.name = name;
-      this.level = level;                             
+      this.level = level;    
+      this.skin = skin;                         
    }
    
    public BrawlStarsCharacter(
                               String name,
-                              String skin,
                               String rarity,
                               int health,
                               double speed,
@@ -43,9 +44,9 @@ public class BrawlStarsCharacter{
                               String brawlerClass,
                               int level,
                               boolean hasHypercharge,
-                              int ammo){
+                              int ammo,
+                              BrawlStarsSkin skin){
       this.name = name;
-      this.skin = skin;
       this.rarity = rarity;
       this.health = health;
       this.speed = speed;
@@ -54,6 +55,7 @@ public class BrawlStarsCharacter{
       this.level = level;
       this.hasHypercharge = hasHypercharge;
       this.ammo = ammo;
+      this.skin = skin;
    }
    
    // methods
@@ -86,9 +88,9 @@ public class BrawlStarsCharacter{
    }
    
    public void displayStats(){
-      // prints the character's stats (instance vaariables)
+      // prints the character's stats (instance variables)
       System.out.println("Brawler: " + name);
-      System.out.println("Skin: " + skin);
+      System.out.println(skin);
       System.out.println("Rarity: " + rarity);
       System.out.println("Health: " + health);
       System.out.println("Speed: " + speed);
@@ -125,5 +127,14 @@ public class BrawlStarsCharacter{
    // setter
    public void setIsMeta(boolean isMeta){
       this.isMeta = isMeta;
+   }
+   
+   // to string
+   
+   public String toString() {
+      String stringToReturn;
+      stringToReturn = "Name: " + name;
+      stringToReturn += "\nClass: " + brawlerClass;
+      return stringToReturn;
    }
 }
