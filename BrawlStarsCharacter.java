@@ -11,6 +11,8 @@ public class BrawlStarsCharacter{
    private int ammo;
    private BrawlStarsSkin skin;
    
+   private static int brawlerNum = 0;
+   
    // constructors
    public BrawlStarsCharacter(){
       name = "Shelly";
@@ -23,6 +25,7 @@ public class BrawlStarsCharacter{
       hasHypercharge = false;
       ammo = 3;
       skin = new BrawlStarsSkin();
+      brawlerNum++;
    }
    
    // simple
@@ -32,7 +35,8 @@ public class BrawlStarsCharacter{
                               BrawlStarsSkin skin){
       this.name = name;
       this.level = level;    
-      this.skin = skin;                         
+      this.skin = skin;         
+      brawlerNum++;                
    }
    
    public BrawlStarsCharacter(
@@ -56,6 +60,7 @@ public class BrawlStarsCharacter{
       this.hasHypercharge = hasHypercharge;
       this.ammo = ammo;
       this.skin = skin;
+      brawlerNum++;
    }
    
    // methods
@@ -119,6 +124,17 @@ public class BrawlStarsCharacter{
       }
    }
    
+   public static int getBrawlerNum(){
+      return brawlerNum;
+   }
+   
+   public static void brawlerConstructorGuidelines(){
+      System.out.println("BrawlStarsCharacter constructors: ");
+      System.out.println("Option 1: default no argument");
+      System.out.println("Option 2: String name, int level, BrawlStarsSkin skin");
+      System.out.println("Option 3: String name, String rarity, int health, double speed, boolean isMeta, String brawlerClass, int level, boolean hasHypercharge, int ammo, BrawlStarsSkin skin");
+      System.out.println("BrawlStarsSkin: String name, String rarity, String collection");
+   }
    // getter
    public boolean getIsMeta(){
       return isMeta;
